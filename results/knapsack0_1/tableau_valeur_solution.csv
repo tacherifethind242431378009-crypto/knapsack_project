@@ -1,0 +1,11 @@
+family;nb_instances;% solutions differentes - BFS vs DFS recursif;% solutions differentes - BFS vs DFS iteratif;% solutions differentes - DFS recursif vs DFS iteratif;% valeurs differentes - BFS vs DFS recursif;% valeurs differentes - BFS vs DFS iteratif;% valeurs differentes - DFS recursif vs DFS iteratif
+almost_equal_weights;20;5.0;5.0;0.0;0.0;0.0;0.0
+greedy_trap;110;0.0;0.0;0.0;0.0;0.0;0.0
+inverse_strongly_correlated;20;5.0;5.0;0.0;0.0;0.0;0.0
+large_capacity;20;0.0;0.0;0.0;0.0;0.0;0.0
+multiple_optima;20;100.0;100.0;0.0;0.0;0.0;0.0
+small_capacity;30;0.0;0.0;0.0;0.0;0.0;0.0
+strongly_correlated;20;30.0;30.0;0.0;0.0;0.0;0.0
+subset_sum;20;65.0;65.0;0.0;0.0;0.0;0.0
+uncorrelated;20;0.0;0.0;0.0;0.0;0.0;0.0
+weakly_correlated;20;5.0;5.0;0.0;0.0;0.0;0.0

@@ -1,0 +1,46 @@
+algorithme;n;familles_entierement_resolues;familles_partiellement_resolues
+DFS recursif;10;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+DFS recursif;20;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+DFS recursif;30;greedy_trap + small_capacity;inverse_strongly_correlated + multiple_optima + strongly_correlated + subset_sum
+DFS recursif;50;greedy_trap;small_capacity
+DFS recursif;75;greedy_trap;
+DFS recursif;100;greedy_trap;
+DFS recursif;150;greedy_trap;
+DFS recursif;250;greedy_trap;
+DFS recursif;400;greedy_trap;
+DFS recursif;650;greedy_trap;
+DFS recursif;1000;greedy_trap;
+DFS recursif;1600;greedy_trap;
+DFS recursif;2500;greedy_trap;
+DFS recursif;4000;greedy_trap;
+DFS recursif;10000;;
+DFS iteratif;10;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+DFS iteratif;20;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+DFS iteratif;30;greedy_trap + small_capacity + uncorrelated + weakly_correlated;inverse_strongly_correlated + multiple_optima + strongly_correlated + subset_sum
+DFS iteratif;50;greedy_trap;small_capacity
+DFS iteratif;75;greedy_trap;
+DFS iteratif;100;greedy_trap;
+DFS iteratif;150;greedy_trap;
+DFS iteratif;250;greedy_trap;
+DFS iteratif;400;greedy_trap;
+DFS iteratif;650;greedy_trap;
+DFS iteratif;1000;greedy_trap;
+DFS iteratif;1600;greedy_trap;
+DFS iteratif;2500;greedy_trap;
+DFS iteratif;4000;greedy_trap;
+DFS iteratif;10000;greedy_trap;
+BFS;10;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+BFS;20;almost_equal_weights + greedy_trap + inverse_strongly_correlated + large_capacity + multiple_optima + small_capacity + strongly_correlated + subset_sum + uncorrelated + weakly_correlated;
+BFS;30;greedy_trap + small_capacity;
+BFS;50;greedy_trap;
+BFS;75;greedy_trap;
+BFS;100;greedy_trap;
+BFS;150;greedy_trap;
+BFS;250;greedy_trap;
+BFS;400;greedy_trap;
+BFS;650;greedy_trap;
+BFS;1000;greedy_trap;
+BFS;1600;;
+BFS;2500;;
+BFS;4000;;
+BFS;10000;;

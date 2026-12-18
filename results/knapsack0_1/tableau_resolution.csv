@@ -1,0 +1,46 @@
+algorithme;n;instances_lancees;resolues_OK;TIMEOUT;MEMORY_LIMIT;SKIPPED;familles_entierement_resolues
+DFS recursif;10;100;100;0;0;0;10
+DFS recursif;20;100;100;0;0;0;10
+DFS recursif;30;38;30;8;0;0;2
+DFS recursif;50;20;11;9;0;0;1
+DFS recursif;75;19;10;9;0;0;1
+DFS recursif;100;19;10;9;0;0;1
+DFS recursif;150;19;10;9;0;0;1
+DFS recursif;250;19;10;9;0;0;1
+DFS recursif;400;19;10;9;0;0;1
+DFS recursif;650;19;10;9;0;0;1
+DFS recursif;1000;19;10;9;0;0;1
+DFS recursif;1600;19;10;9;0;0;1
+DFS recursif;2500;19;10;9;0;0;1
+DFS recursif;4000;19;10;9;0;0;1
+DFS recursif;10000;19;0;0;0;19;0
+DFS iteratif;10;100;100;0;0;0;10
+DFS iteratif;20;100;100;0;0;0;10
+DFS iteratif;30;38;32;6;0;0;4
+DFS iteratif;50;20;11;9;0;0;1
+DFS iteratif;75;19;10;9;0;0;1
+DFS iteratif;100;19;10;9;0;0;1
+DFS iteratif;150;19;10;9;0;0;1
+DFS iteratif;250;19;10;9;0;0;1
+DFS iteratif;400;19;10;9;0;0;1
+DFS iteratif;650;19;10;9;0;0;1
+DFS iteratif;1000;19;10;9;0;0;1
+DFS iteratif;1600;19;10;9;0;0;1
+DFS iteratif;2500;19;10;9;0;0;1
+DFS iteratif;4000;19;10;9;0;0;1
+DFS iteratif;10000;19;10;9;0;0;1
+BFS;10;1000;1000;0;0;0;10
+BFS;20;1000;1000;0;0;0;10
+BFS;30;208;200;0;8;0;2
+BFS;50;109;100;0;9;0;1
+BFS;75;109;100;0;9;0;1
+BFS;100;109;100;0;9;0;1
+BFS;150;109;100;0;9;0;1
+BFS;250;109;100;0;9;0;1
+BFS;400;109;100;0;9;0;1
+BFS;650;109;100;0;9;0;1
+BFS;1000;109;100;0;9;0;1
+BFS;1600;10;0;1;9;0;0
+BFS;2500;10;0;1;9;0;0
+BFS;4000;10;0;1;9;0;0
+BFS;10000;10;0;1;9;0;0

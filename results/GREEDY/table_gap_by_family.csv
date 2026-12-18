@@ -1,0 +1,12 @@
+family,instances,value_first_mean_gap_%,value_first_median_gap_%,value_first_max_gap_%,value_first_%_instances_optimal,weight_first_mean_gap_%,weight_first_median_gap_%,weight_first_max_gap_%,weight_first_%_instances_optimal,all_three_equal_%
+uncorrelated,1500,8.526,7.603,48.489,0.533,12.769,12.655,56.936,0.2,0.0
+weakly_correlated,1500,7.869,7.838,17.894,0.0,8.529,8.46,21.404,0.0,0.0
+strongly_correlated,1500,14.179,13.895,34.256,0.0,0.0,0.0,0.0,100.0,0.0
+inverse_strongly_correlated,1500,0.0,0.0,0.0,100.0,15.003,14.761,42.813,0.0,0.0
+almost_equal_weights,1500,0.022,0.014,0.588,24.133,31.396,31.465,77.078,0.067,0.0
+small_capacity,1500,46.706,46.937,87.233,0.267,13.659,13.298,78.419,1.2,0.067
+large_capacity,1500,0.373,0.226,16.759,10.133,4.182,4.218,13.781,1.933,0.8
+subset_sum,1500,0.0,0.0,0.0,100.0,0.0,0.0,0.0,100.0,100.0
+multiple_optima,1500,0.0,0.0,0.0,100.0,0.0,0.0,0.0,100.0,100.0
+greedy_trap,1500,0.0,0.0,0.0,100.0,0.137,0.131,0.2,0.0,0.0
+ALL,15000,7.767,0.038,87.233,43.507,8.568,5.81,78.419,30.34,20.087
